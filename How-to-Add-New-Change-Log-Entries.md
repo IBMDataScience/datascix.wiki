@@ -4,7 +4,7 @@
 
 ### (2) Get Image for Change Log Entry
 
-- Applicable for `image_url` field.
+- Applicable to the `image_url` field.
 - Format should be Portable Network Graphics (`PNG`)
 - File extension should be lower-case
    - e.g. `*.png`
@@ -13,7 +13,7 @@
    - Width should be ~`480` pixels and the height natural (flexible).
    - TODO: Need to discuss with Design and DEV teams to rectify in the UI.
 
-### (3) Get Corresponding Blog Entry URL
+### (3) Get Blog Entry URL for Change Log Entry
 
-- Applicable for `blog_url` field.
-
+- Applicable to the `blog_url` field.
+- Blog entries are sourced from `http://datascience.ibm.com/blog`.
