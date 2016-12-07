@@ -1,17 +1,19 @@
-### Overview
+### (a) Overview
+---
 
 - The Change Log is rendered in the `What's New` page in the Data Science Experience (DSX) site.
 - Data for the Change Log is stored in JSON (JavaScript Object Notation) files.
 - These JSON files adhere to a strict format / schema.
 - There are 3 separate JSON files to maintain.
-   - See section below: `Change Log / Environment Mappings`.
+   - See section below: `(c) Change Log / Environment Mappings`.
 - Each JSON files corresponds to a DevOps deployment environment for the DSX site.
-   - See section below: `DSX Environments`.
+   - See section below: `(b) DSX Environments`.
 - Publishing a new Change Log entry is simply done by committing a change to a JSON file to this GitHub repository.
    - `Important`: A Change Log entry becomes "live" in it's deployment environment immediately on commit.
    - As a result, extreme care must be taken when making changes.
 
-### DSX Environments
+### (b) DSX Environments
+---
 
 #### YP PROD -- Production Environment
 
@@ -23,7 +25,7 @@
 #### YP QA -- Test Environment
 
 - Pre-Auth: https://datascix-qa.ng.bluemix.net/
-0 Post-Auth: https://apsx-qa.ng.bluemix.net/analytics
+- Post-Auth: https://apsx-qa.ng.bluemix.net/analytics
 - Used by the QA team for automated UI testing, system verification testing, security testing, etc.
 - Environment Stability: High
 
@@ -36,7 +38,8 @@
 - Used by the development team for sanity testing.
 - Environment Stability: Low (Experimental)
 
-### Change Log / Environment Mappings
+### (c) Change Log / Environment Mappings
+---
 
 | DSX Environment | Change Log Path | DSX URL |
 | --- | --- | --- |
