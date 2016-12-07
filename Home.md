@@ -1,6 +1,6 @@
 ### Development Environment Setup Instructions
 
-TODO
+https://github.com/IBMDataScience/datascix/wiki/Development-Environment-Setup-Instructions
 
 ### How to Add New Change Log Entries
 
