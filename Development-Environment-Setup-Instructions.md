@@ -33,7 +33,9 @@ $ npm -v
 
 ### (5) Install Grunt Task Runner
 
-- Run: `npm install grunt -g`
+```shell
+npm install grunt -g
+```
 
 ### (6) Test Grunt Task Runner
 
