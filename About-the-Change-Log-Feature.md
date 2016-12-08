@@ -12,6 +12,8 @@
 - There are 3 separate JSON files to maintain.
    - Each JSON files corresponds to a DevOps deployment environment for the DSX site.
    - See section below: `(d) Environment / Change Log JSON File Mappings`.
+   - It is important that an environment does not rely on resources from another environment to maintain independence and stability.
+   - For this reason, we require 3 separate copies of images referenced by the JSON file.
 - Publishing a new Change Log entry is simply done by committing a change to a JSON file to this GitHub repository.
    - `Important`: A Change Log entry becomes "live" in it's deployment environment immediately on commit.
    - As a result, extreme care must be taken when making changes.
