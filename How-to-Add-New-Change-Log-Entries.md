@@ -34,12 +34,7 @@
 - `Important`: Do NOT upload any changes related to the JSON Change Log files yet (i.e. `entries.json`).
 - Note: This step seems premature / counter-intuitive; but, is required to validate whether the image URLs resolve correctly via the automated validation script.
 
-### (5) Get Blog Entry URL for Change Log Entry
-
-- Applicable to the `blog_url` field.
-- Blog entries are sourced from `http://datascience.ibm.com/blog`.
-
-### (6) Add Stub Change Log Entry to DEV Copy of JSON File
+### (5) Add Stub Change Log Entry to DEV Copy of JSON File
 
 - i.e. [public/dev/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/dev/changelog/entries.json)
 - Stub entry template:
@@ -56,17 +51,47 @@
 ```
 - `Important`: Do not leave a trailing comma (`,`) if adding the entry to the end of the file.
 
-### (7) Specify the Change Log ID
+### (6) Specify the ID
 
 - Applicable to the `id` field.
 - The ID must be a valid Globally Unique Identifier (GUID).
 - Go to [Online GUID Generator](https://www.guidgenerator.com/online-guid-generator.aspx)
-- Click "Generate some GUIDS!".
+- Click the "Generate some GUIDS!" button.
 - Copy the GUID value and use it for the ID value.
    - e.g. `cd299019-2223-4aa3-a8a8-779b1b36b12a`
 
+### (7) Specify the Title
 
+- Applicable to the `title` field.
 
-- `Important`: Always use secure (`HTTPS`) image URLs
-   - Loading mixed (insecure) display content “http://datascience.ibm.com/blog/content/images/2016/08/wRdxWjmL4w.gif” on a secure page
+### (8) Specify the Author
 
+- Applicable to the `author` field.
+
+### (9) Specify the Date
+
+- Applicable to the `date` field.
+- The date format must be in UTC and conform to [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601).
+- e.g. `2016-08-15T08:06:05.524Z`
+
+### (10) Specify the Message
+
+- Applicable to the `message` field.
+
+### (11) Specify the Image URL
+
+- Applicable to the `image_url` field.
+- Use the URL to the image you uploaded to GitHub in step `(4) Upload Images for Change Log Entry`. 
+- i.e. `https://github.com/IBMDataScience/datascix/blob/master/public/dev/changelog/img/projectTabs.png?raw=true`
+- `Important`: Make sure to refer to the correct image path.
+   - i.e. In this case `public/dev`
+- `Important`: Remember to add the `?raw=true` query parameter to the end of the URL.
+- `Important`: Always use secure (`HTTPS`) image URLs.
+   - Otherwise, users will encounter security-related web browser exceptions when loading the DSX Change Log / What's New page.
+   - e.g. Loading mixed (insecure) display content "http://datascience.ibm.com/blog/content/images/2016/08/wRdxWjmL4w.gif" on a secure page.
+
+### (12) Specify the Blog URL
+
+- Applicable to the `blog_url` field.
+- Blog entries are sourced from `http://datascience.ibm.com/blog`.
+- e.g. `http://datascience.ibm.com/blog/upload-data-and-create-data-frames-in-jupyter-notebooks/`
