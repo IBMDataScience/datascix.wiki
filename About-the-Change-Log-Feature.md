@@ -2,12 +2,16 @@
 ---
 
 - The Change Log is rendered in the `What's New` page in the Data Science Experience (DSX) site.
+- There are 3 DevOps deployment environments for the DSX site.
+   - See section below: `(b) DSX Environments`.
+- There are 3 `Change Log` / `What's New` pages.
+   - Each page corresponds to a DevOps deployment environment for the DSX site.
+   - See section below: `(c) Environment / Change Log Page Mappings`
 - Data for the Change Log is stored in JSON (JavaScript Object Notation) files.
 - These JSON files adhere to a strict format / schema.
 - There are 3 separate JSON files to maintain.
-   - See section below: `(c) Change Log / Environment Mappings`.
-- Each JSON files corresponds to a DevOps deployment environment for the DSX site.
-   - See section below: `(b) DSX Environments`.
+   - Each JSON files corresponds to a DevOps deployment environment for the DSX site.
+   - See section below: `(d) Environment / Change Log JSON File Mappings`.
 - Publishing a new Change Log entry is simply done by committing a change to a JSON file to this GitHub repository.
    - `Important`: A Change Log entry becomes "live" in it's deployment environment immediately on commit.
    - As a result, extreme care must be taken when making changes.
@@ -38,11 +42,22 @@
 - Used by the development team for sanity testing.
 - Environment Stability: Low (Experimental)
 
-### (c) Change Log / Environment Mappings
+### (c) Environment / Change Log Page Mappings
 ---
 
-| DSX Environment | Change Log Path | DSX URL |
-| --- | --- | --- |
-| YS1 DEV | [public/dev/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/dev/changelog/entries.json) | https://apsx-dev.stage1.ng.bluemix.net/whats-new |
-| YP QA | [public/qa/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/qa/changelog/entries.json) | https://apsx-qa.ng.bluemix.net/whats-new |
-| YP PROD | [public/prod/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/prod/changelog/entries.json) | https://apsportal.ibm.com/whats-new |
+| DSX Environment | DSX Change Log URL |
+| --- | --- |
+| YS1 DEV | https://apsx-dev.stage1.ng.bluemix.net/whats-new |
+| YP QA | https://apsx-qa.ng.bluemix.net/whats-new |
+| YP PROD | https://apsportal.ibm.com/whats-new |
+
+### (d) Environment / Change Log JSON File Mappings
+---
+
+| DSX Environment | Change Log Path |
+| --- | --- |
+| YS1 DEV | [public/dev/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/dev/changelog/entries.json) |
+| YP QA | [public/qa/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/qa/changelog/entries.json) |
+| YP PROD | [public/prod/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/prod/changelog/entries.json) |
+
+
