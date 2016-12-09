@@ -34,7 +34,7 @@
 - `Important`: Do NOT upload any changes related to the JSON Change Log files yet (i.e. `entries.json`).
 - Note: This step seems premature / counter-intuitive; but, is required to validate whether the image URLs resolve correctly via the automated validation script.
 
-### (5) Add Stub Change Log Entry to DEV JSON File
+### (5) Add Stub Change Log Entry to `YS1 DEV` JSON File
 
 - i.e. [public/dev/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/dev/changelog/entries.json)
 - Stub entry template:
@@ -96,7 +96,7 @@
 - Blog entries are sourced from `http://datascience.ibm.com/blog`.
 - e.g. `http://datascience.ibm.com/blog/upload-data-and-create-data-frames-in-jupyter-notebooks/`
 
-### (13) Validate the DEV JSON File Syntax
+### (13) Validate the `YS1 DEV` JSON File Syntax
 
 - Change to the `datascix` directory (root of local GitHub repository):
 ```shell
@@ -108,7 +108,7 @@ $ grunt jsonlint
 ```
 - Fix reported errors (if any).
 
-### (13) Validate the DEV JSON File Content
+### (13) Validate the `YS1 DEV` JSON File Content
 
 - Validate the JSON content:
 ```shell
@@ -116,6 +116,8 @@ $ grunt urlValidate:dev
 ```
 - Fix reported errors (if any).
 
-### (14) Verify Change Log Entry in DSX What's New Page
+### (14) Verify Change Log Entry in `YS1 DEV` Environment
 
-- TODO: LEFT OFF HERE
+- Go to the [DSX What's New Page](https://apsx-dev.stage1.ng.bluemix.net/whats-new) in the development environment.
+- Visually verify the new Change Log entry.
+
