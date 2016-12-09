@@ -2,11 +2,11 @@
 
 - [About the Change Log Feature](https://github.com/IBMDataScience/datascix/wiki/About-the-Change-Log-Feature)
 
-### Setup Development Environment
+### Development Environment
 
-- [Development Environment Setup Instructions](https://github.com/IBMDataScience/datascix/wiki/Development-Environment-Setup-Instructions)
+- [How to Setup the Development Environment](https://github.com/IBMDataScience/datascix/wiki/How-to-Setup-the-Development-Environment)
 
-### How to Add New Change Log Entries
+### Change Log
 
 - [How to Add New Change Log Entries](https://github.com/IBMDataScience/datascix/wiki/How-to-Add-New-Change-Log-Entries)
 
