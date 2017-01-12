@@ -49,7 +49,7 @@
 		"blog_url" : ""
 	}
 ```
-- `Recommended`: Add the new entry to the beginning of the file (i.e. first entry) in order to arrange the entries in reverse chronology order (to mirror how the entries are presented in the `DSX What's New Page`).
+- `Recommended`: Add the new entry to the beginning of the file (i.e. first entry) in order to arrange the entries in reverse chronological order (to mirror how the entries are presented in the `DSX What's New Page`).
 - `Important`: Do not leave a trailing comma (`,`) if adding the entry to the end of the file.
 
 ### (6) Specify the Title
@@ -129,3 +129,36 @@ $ grunt urlValidate:dev
 - Go to the [DSX What's New Page](https://apsx-dev.stage1.ng.bluemix.net/whats-new) in the development environment.
 - Visually verify the new Change Log entry.
 
+### (16) Add New Change Log Entry to `YP QA` JSON Change Log File 
+
+- Copy the new `YS1 DEV ` Change Log entry to the `YP QA` JSON Change Log file.
+- i.e. [public/qa/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/qa/changelog/entries.json)
+- `Important`: Replace the `/dev/` path segment with `/qa/` in the `image_url` property field value.
+
+### (17) Validate the `YP QA` JSON Change Log File Syntax
+
+- Validate the JSON syntax:
+```shell
+$ grunt jsonlint
+```
+- Fix reported errors (if any).
+
+### (18) Validate the `YP QA` JSON Change Log File Content
+
+- `Important`: Ensure that you have already uploaded the images for the Change Log entry in Step (4).
+- Validate the JSON content:
+```shell
+$ grunt urlValidate:qa
+```
+- Fix reported errors (if any).
+- `Recommended`: Use a visual file comparison and difference (diff) tool to manually review your changes to the JSON file with the previous version / commit.
+
+### (19) Upload the `YP QA` JSON Change Log File 
+
+- i.e. Commit file to remote GitHub repository.
+- i.e. [public/qa/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/qa/changelog/entries.json)
+
+### (20) Verify Change Log Entry in `YP QA` Environment
+
+- Go to the [DSX What's New Page](https://apsx-qa.ng.bluemix.net/whats-new) in the test (quality assurance) environment.
+- Visually verify the new Change Log entry.
