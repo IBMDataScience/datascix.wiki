@@ -40,8 +40,8 @@
 - Stub entry template:
 ```json
 	{
-		"id" : "",
 		"title" : "",
+		"id" : "",
 		"author" : "",
 		"date" : "",
 		"message" : "",
@@ -51,7 +51,11 @@
 ```
 - `Important`: Do not leave a trailing comma (`,`) if adding the entry to the end of the file.
 
-### (6) Specify the ID
+### (6) Specify the Title
+
+- Applicable to the `title` field.
+
+### (7) Specify the ID
 
 - Applicable to the `id` field.
 - The ID must be a valid Globally Unique Identifier (GUID).
@@ -59,10 +63,6 @@
 - Click the "Generate some GUIDS!" button.
 - Copy the GUID value and use it for the ID value.
    - e.g. `cd299019-2223-4aa3-a8a8-779b1b36b12a`
-
-### (7) Specify the Title
-
-- Applicable to the `title` field.
 
 ### (8) Specify the Author
 
