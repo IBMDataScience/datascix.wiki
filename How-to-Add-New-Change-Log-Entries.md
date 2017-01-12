@@ -108,15 +108,21 @@ $ grunt jsonlint
 ```
 - Fix reported errors (if any).
 
-### (13) Validate the `YS1 DEV` JSON File Content
+### (13) Validate the `YS1 DEV` JSON Change Log File Content
 
+- `Important`: Ensure that you have already uploaded the images for the Change Log entry in Step (4).
 - Validate the JSON content:
 ```shell
 $ grunt urlValidate:dev
 ```
 - Fix reported errors (if any).
 
-### (14) Verify Change Log Entry in `YS1 DEV` Environment
+### (14) Upload the `YS1 DEV` JSON Change Log File 
+
+- i.e. Commit file to remote GitHub repository.
+- i.e. [public/dev/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/dev/changelog/entries.json)
+
+### (*) Verify Change Log Entry in `YS1 DEV` Environment
 
 - Go to the [DSX What's New Page](https://apsx-dev.stage1.ng.bluemix.net/whats-new) in the development environment.
 - Visually verify the new Change Log entry.
