@@ -34,7 +34,7 @@
 - `Important`: Do NOT upload any changes related to the JSON Change Log files yet (i.e. `entries.json`).
 - Note: This step seems premature / counter-intuitive; but, is required to validate whether the image URLs resolve correctly via the automated validation script.
 
-### (5) Add Stub Change Log Entry to `YS1 DEV` JSON File
+### (5) Add Stub Change Log Entry to `YS1 DEV` JSON Change Log File
 
 - i.e. [public/dev/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/dev/changelog/entries.json)
 - Stub entry template:
@@ -96,7 +96,7 @@
 - Blog entries are sourced from `http://datascience.ibm.com/blog`.
 - e.g. `http://datascience.ibm.com/blog/upload-data-and-create-data-frames-in-jupyter-notebooks/`
 
-### (13) Validate the `YS1 DEV` JSON File Syntax
+### (13) Validate the `YS1 DEV` JSON Change Log File Syntax
 
 - Change to the `datascix` directory (root of local GitHub repository):
 ```shell
@@ -116,6 +116,7 @@ $ grunt jsonlint
 $ grunt urlValidate:dev
 ```
 - Fix reported errors (if any).
+- `Recommended`: Use a visual file comparison and difference (diff) tool to manually review your changes to the JSON file with the previous version / commit.
 
 ### (14) Upload the `YS1 DEV` JSON Change Log File 
 
