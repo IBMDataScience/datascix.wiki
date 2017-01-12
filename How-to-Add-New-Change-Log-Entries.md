@@ -162,3 +162,37 @@ $ grunt urlValidate:qa
 
 - Go to the [DSX What's New Page](https://apsx-qa.ng.bluemix.net/whats-new) in the test (quality assurance) environment.
 - Visually verify the new Change Log entry.
+
+### (21) Add New Change Log Entry to `YP PROD` JSON Change Log File 
+
+- Copy the new `YS1 DEV ` Change Log entry to the `YP PROD` JSON Change Log file.
+- i.e. [public/prod/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/prod/changelog/entries.json)
+- `Important`: Replace the `/dev/` path segment with `/prod/` in the `image_url` property field value.
+
+### (22) Validate the `YP PROD` JSON Change Log File Syntax
+
+- Validate the JSON syntax:
+```shell
+$ grunt jsonlint
+```
+- Fix reported errors (if any).
+
+### (23) Validate the `YP PROD` JSON Change Log File Content
+
+- `Important`: Ensure that you have already uploaded the images for the Change Log entry in Step (4).
+- Validate the JSON content:
+```shell
+$ grunt urlValidate:prod
+```
+- Fix reported errors (if any).
+- `Recommended`: Use a visual file comparison and difference (diff) tool to manually review your changes to the JSON file with the previous version / commit.
+
+### (24) Upload the `YP PROD` JSON Change Log File 
+
+- i.e. Commit file to remote GitHub repository.
+- i.e. [public/prod/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/prod/changelog/entries.json)
+
+### (25) Verify Change Log Entry in `YP PROD` Environment
+
+- Go to the [DSX What's New Page](https://apsportal.ibm.com/whats-new) in the production environment.
+- Visually verify the new Change Log entry.
