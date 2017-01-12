@@ -49,6 +49,7 @@
 		"blog_url" : ""
 	}
 ```
+- `Recommended`: Add the new entry to the beginning of the file (i.e. first entry) in order to arrange the entries in reverse chronology order (to mirror how the entries are presented in the `DSX What's New Page`).
 - `Important`: Do not leave a trailing comma (`,`) if adding the entry to the end of the file.
 
 ### (6) Specify the Title
@@ -123,7 +124,7 @@ $ grunt urlValidate:dev
 - i.e. Commit file to remote GitHub repository.
 - i.e. [public/dev/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/dev/changelog/entries.json)
 
-### (*) Verify Change Log Entry in `YS1 DEV` Environment
+### (15) Verify Change Log Entry in `YS1 DEV` Environment
 
 - Go to the [DSX What's New Page](https://apsx-dev.stage1.ng.bluemix.net/whats-new) in the development environment.
 - Visually verify the new Change Log entry.
