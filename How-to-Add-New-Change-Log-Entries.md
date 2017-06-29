@@ -12,7 +12,8 @@
 - Format should be Portable Network Graphics (`PNG`)
 - File extension should be lower-case
    - e.g. `*.png`
-- Image resolution should be exactly `479 x 223` pixels.
+- Image resolution should be exactly `958 x 446` pixels.
+   - The thumbnail preview image will be scaled down to exactly `479 x 223`.
    - Note: This requirement is too strict.
    - Width should be ~`480` pixels and the height natural (flexible).
    - TODO: Need to discuss with Design and DEV teams to rectify in the UI.
