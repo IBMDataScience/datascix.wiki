@@ -1,5 +1,6 @@
 ### (0) Background Information
 
+- **Note**: Before you create a What's New entry, it must be reviewed by the Marketing department. The current contact for this is Erin Lehr (edlehr@us.ibm.com).
 - [About the Change Log Feature](https://github.com/IBMDataScience/datascix/wiki/About-the-Change-Log-Feature)
 
 ### (1) Development Environment
