@@ -110,7 +110,18 @@
 - Blog entries are sourced from `http://datascience.ibm.com/blog`.
 - e.g. `http://datascience.ibm.com/blog/upload-data-and-create-data-frames-in-jupyter-notebooks/`
 
-### (14) Validate the `YS1 DEV` JSON Change Log File Syntax
+### (14) Specify the Audience
+- Applicable to the audience field (an array which lists the relevant audience for this blog post)
+- A single pair of square brackets must surround the entire set of values for this field
+- If the array is left empty, it is assumed that the blog post is targeted toward all offerings (WDP wide)
+- valid values for offerings include:
+    - “data_science_experience”
+    - “data_refinery”
+    - “data_catalog”
+- Separate offerings by commas
+
+
+### (15) Validate the `YS1 DEV` JSON Change Log File Syntax
 
 - Change to the `datascix` directory (root of local GitHub repository):
 ```shell
@@ -122,7 +133,7 @@ $ grunt jsonlint
 ```
 - Fix reported errors (if any).
 
-### (15) Validate the `YS1 DEV` JSON Change Log File Content
+### (16) Validate the `YS1 DEV` JSON Change Log File Content
 
 - `Important`: Ensure that you have already uploaded the images for the Change Log entry in Step (4).
 - Validate the JSON content:
@@ -132,23 +143,23 @@ $ grunt urlValidate:dev
 - Fix reported errors (if any).
 - `Recommended`: Use a visual file comparison and difference (diff) tool to manually review your changes to the JSON file with the previous version / commit.
 
-### (16) Upload the `YS1 DEV` JSON Change Log File 
+### (17) Upload the `YS1 DEV` JSON Change Log File 
 
 - i.e. Commit file to remote GitHub repository.
 - i.e. [public/dev/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/dev/changelog/entries.json)
 
-### (17) Verify Change Log Entry in `YS1 DEV` Environment
+### (18) Verify Change Log Entry in `YS1 DEV` Environment
 
 - Go to the [DSX What's New Page](https://apsx-dev.stage1.ng.bluemix.net/whats-new) in the development environment.
 - Visually verify the new Change Log entry.
 
-### (18) Add New Change Log Entry to `YP QA` JSON Change Log File 
+### (19) Add New Change Log Entry to `YP QA` JSON Change Log File 
 
 - Copy the new `YS1 DEV ` Change Log entry to the `YP QA` JSON Change Log file.
 - i.e. [public/qa/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/qa/changelog/entries.json)
 - `Important`: Replace the `/dev/` path segment with `/qa/` in the `image_url` property field value.
 
-### (19) Validate the `YP QA` JSON Change Log File Syntax
+### (20) Validate the `YP QA` JSON Change Log File Syntax
 
 - Validate the JSON syntax:
 ```shell
@@ -156,7 +167,7 @@ $ grunt jsonlint
 ```
 - Fix reported errors (if any).
 
-### (20) Validate the `YP QA` JSON Change Log File Content
+### (21) Validate the `YP QA` JSON Change Log File Content
 
 - `Important`: Ensure that you have already uploaded the images for the Change Log entry in Step (4).
 - Validate the JSON content:
@@ -166,23 +177,23 @@ $ grunt urlValidate:qa
 - Fix reported errors (if any).
 - `Recommended`: Use a visual file comparison and difference (diff) tool to manually review your changes to the JSON file with the previous version / commit.
 
-### (21) Upload the `YP QA` JSON Change Log File 
+### (22) Upload the `YP QA` JSON Change Log File 
 
 - i.e. Commit file to remote GitHub repository.
 - i.e. [public/qa/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/qa/changelog/entries.json)
 
-### (22) Verify Change Log Entry in `YP QA` Environment
+### (23) Verify Change Log Entry in `YP QA` Environment
 
 - Go to the [DSX What's New Page](https://apsx-qa.ng.bluemix.net/whats-new) in the test (quality assurance) environment.
 - Visually verify the new Change Log entry.
 
-### (23) Add New Change Log Entry to `YP PROD` JSON Change Log File 
+### (24) Add New Change Log Entry to `YP PROD` JSON Change Log File 
 
 - Copy the new `YS1 DEV ` Change Log entry to the `YP PROD` JSON Change Log file.
 - i.e. [public/prod/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/prod/changelog/entries.json)
 - `Important`: Replace the `/dev/` path segment with `/prod/` in the `image_url` property field value.
 
-### (24) Validate the `YP PROD` JSON Change Log File Syntax
+### (25) Validate the `YP PROD` JSON Change Log File Syntax
 
 - Validate the JSON syntax:
 ```shell
@@ -190,7 +201,7 @@ $ grunt jsonlint
 ```
 - Fix reported errors (if any).
 
-### (25) Validate the `YP PROD` JSON Change Log File Content
+### (26) Validate the `YP PROD` JSON Change Log File Content
 
 - `Important`: Ensure that you have already uploaded the images for the Change Log entry in Step (4).
 - Validate the JSON content:
@@ -200,12 +211,12 @@ $ grunt urlValidate:prod
 - Fix reported errors (if any).
 - `Recommended`: Use a visual file comparison and difference (diff) tool to manually review your changes to the JSON file with the previous version / commit.
 
-### (26) Upload the `YP PROD` JSON Change Log File 
+### (27) Upload the `YP PROD` JSON Change Log File 
 
 - i.e. Commit file to remote GitHub repository.
 - i.e. [public/prod/changelog/entries.json](https://github.com/IBMDataScience/datascix/blob/master/public/prod/changelog/entries.json)
 
-### (27) Verify Change Log Entry in `YP PROD` Environment
+### (28) Verify Change Log Entry in `YP PROD` Environment
 
 - Go to the [DSX What's New Page](https://apsportal.ibm.com/whats-new) in the production environment.
 - Visually verify the new Change Log entry.
